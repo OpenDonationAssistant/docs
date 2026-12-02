@@ -138,7 +138,7 @@ paths:
         content:
           application/json:
             schema:
-              $ref: "#/components/schemas/ReorderCommand"
+              $ref: "#/components/schemas/ReorderApi.ReorderRequest"
         required: true
       responses:
         "200":
@@ -283,13 +283,12 @@ components:
       properties:
         id:
           type: string
-    ReorderCommand:
-      required:
-      - ids
+    ReorderApi.ReorderRequest:
       type: object
       properties:
         ids:
           type: array
+          nullable: true
           items:
             type: string
     TemplateDto:
