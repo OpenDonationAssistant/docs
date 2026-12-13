@@ -73,7 +73,9 @@ paths:
           content:
             application/json:
               schema:
-                $ref: "#/components/schemas/AddActionApi.AddActionResult"
+                type: array
+                items:
+                  $ref: "#/components/schemas/AddActionApi.AddActionResult"
   /actions/commands/delete-actions:
     post:
       summary: Delete actions
@@ -128,6 +130,26 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/EnableActionsApi.EnableActionsResult"
+  /actions/commands/update-actions:
+    post:
+      summary: Update actions
+      description: "Updates name, price and category of existing actions"
+      operationId: updateActions
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/UpdateActionsApi.UpdateActionsCommand"
+        required: true
+      responses:
+        "200":
+          description: Actions successfully updated
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/UpdateActionsApi.UpdateActionResult"
 components:
   schemas:
     ActionControllerApi.ActionDto:
@@ -139,6 +161,7 @@ components:
       - name
       - payload
       - price
+      - provider
       type: object
       properties:
         id:
@@ -150,6 +173,8 @@ components:
         category:
           type: string
         game:
+          type: string
+        provider:
           type: string
         enabled:
           type: boolean
@@ -221,6 +246,9 @@ components:
           type: array
           items:
             $ref: "#/components/schemas/AddActionApi.ActionParameter"
+        provider:
+          type: string
+          nullable: true
     Amount:
       required:
       - currency
@@ -329,3 +357,45 @@ components:
           type: array
           items:
             type: string
+    UpdateActionsApi.UpdateActionResult:
+      required:
+      - message
+      - success
+      type: object
+      properties:
+        success:
+          type: boolean
+        message:
+          type: string
+        action:
+          nullable: true
+          allOf:
+          - $ref: "#/components/schemas/ActionControllerApi.ActionDto"
+    UpdateActionsApi.UpdateActionsCommand:
+      required:
+      - actions
+      type: object
+      properties:
+        actions:
+          type: array
+          items:
+            $ref: "#/components/schemas/UpdateActionsApi.UpdatedAction"
+    UpdateActionsApi.UpdatedAction:
+      required:
+      - category
+      - id
+      - name
+      - price
+      type: object
+      properties:
+        id:
+          minLength: 1
+          type: string
+        name:
+          minLength: 1
+          type: string
+        price:
+          $ref: "#/components/schemas/Amount"
+        category:
+          minLength: 1
+          type: string
