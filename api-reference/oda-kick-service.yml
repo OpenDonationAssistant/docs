@@ -38,9 +38,8 @@ components:
         id:
           type: string
     GetChannelInfo.GetChannelInfoCommand:
-      required:
-      - tokenId
       type: object
       properties:
         tokenId:
           type: string
+          nullable: true
