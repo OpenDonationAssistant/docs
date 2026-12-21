@@ -591,17 +591,20 @@ components:
       - id
       - settings
       - system
-      - token
       - type
       type: object
       properties:
         id:
+          minLength: 1
           type: string
         token:
           type: string
+          nullable: true
         type:
+          minLength: 1
           type: string
         system:
+          minLength: 1
           type: string
         settings:
           type: object
