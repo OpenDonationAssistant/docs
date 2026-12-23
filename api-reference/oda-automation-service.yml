@@ -13,7 +13,8 @@ paths:
     get:
       summary: List alerts
       description: Retrieves paginated alerts for the authenticated user with optional
-        filters
+        filters. Each alert includes originId - the id of the payment or history item
+        that produced it (null for manually created alerts).
       operationId: listAlerts
       parameters:
       - name: after
@@ -479,6 +480,15 @@ components:
           format: date-time
         hidden:
           type: boolean
+        originId:
+          type: string
+          nullable: true
+        source:
+          type: string
+          nullable: true
+        event:
+          type: string
+          nullable: true
     AlertData.AlertMedia:
       required:
       - url
@@ -924,9 +934,12 @@ components:
       - ascending
       - direction
       - ignoreCase
+      - nullOrdering
       - property
       type: object
       properties:
+        nullOrdering:
+          $ref: "#/components/schemas/Sort.Order.NullOrdering"
         ignoreCase:
           type: boolean
         direction:
@@ -940,6 +953,12 @@ components:
       enum:
       - ASC
       - DESC
+    Sort.Order.NullOrdering:
+      type: string
+      enum:
+      - NONE
+      - FIRST
+      - LAST
     TriggerRuleApi.TriggerRuleCommand:
       required:
       - id
