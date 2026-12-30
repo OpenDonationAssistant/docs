@@ -22,7 +22,7 @@
         "groups": [
           {
             "group": "History",
-            "openapi": "api-reference/oda-history-service-0.19.0.yml",
+            "openapi": "api-reference/oda-history-service.yml",
             "pages": [
               "history-service-description"
             ]
@@ -127,7 +127,7 @@
     ]
   },
   "api": {
-    "openapi": "/api-reference/oda-history-service-1.0.0.yml",
+    "openapi": "/api-reference/oda-history-service.yml",
     "asyncapi": "/api-reference/asyncapi.yaml"
   },
   "appearance": {

@@ -38,6 +38,7 @@ jobs:
     strategy:
       matrix:
         service:
+          - actions-service
           - paywall-service
           - widget-service
           - streamelements-service
