@@ -85,14 +85,14 @@
           },
           {
             "group": "Payment",
-            "openapi": "api-reference/oda-payment-service-0.5.0.yml",
+            "openapi": "api-reference/oda-payment-service.yml",
             "pages": [
               "payment-service-description"
             ]
           },
           {
             "group": "Recipient",
-            "openapi": "api-reference/oda-recipient-service-0.13.0.yml",
+            "openapi": "api-reference/oda-recipient-service.yml",
             "pages": [
               "recipient-service-description"
             ]
