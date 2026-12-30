@@ -29,56 +29,56 @@
           },
           {
             "group": "Actions",
-            "openapi": "api-reference/oda-actions-service-0.1.0.yml",
+            "openapi": "api-reference/oda-actions-service.yml",
             "pages": [
               "actions-service-description"
             ]
           },
           {
             "group": "Automation",
-            "openapi": "api-reference/oda-automation-service-0.3.0.yml",
+            "openapi": "api-reference/oda-automation-service.yml",
             "pages": [
               "automation-service-description"
             ]
           },
           {
             "group": "Config",
-            "openapi": "api-reference/oda-config-service-1.0.0.yml",
+            "openapi": "api-reference/oda-config-service.yml",
             "pages": [
               "config-service-description"
             ]
           },
           {
             "group": "Files",
-            "openapi": "api-reference/oda-files-service-1.0.0.yml",
+            "openapi": "api-reference/oda-files-service.yml",
             "pages": [
               "files-service-description"
             ]
           },
           {
             "group": "Fonts",
-            "openapi": "api-reference/oda-font-service-1.0.0.yml",
+            "openapi": "api-reference/oda-font-service.yml",
             "pages": [
               "fonts-service-description"
             ]
           },
           {
             "group": "Max Messanger",
-            "openapi": "api-reference/oda-max-service-1.0.0.yml",
+            "openapi": "api-reference/oda-max-service.yml",
             "pages": [
               "max-service-description"
             ]
           },
           {
             "group": "Media",
-            "openapi": "api-reference/oda-media-service-1.0.0.yml",
+            "openapi": "api-reference/oda-media-service.yml",
             "pages": [
               "media-service-description"
             ]
           },
           {
             "group": "News",
-            "openapi": "api-reference/oda-news-service-1.0.0.yml",
+            "openapi": "api-reference/oda-news-service.yml",
             "pages": [
               "news-service-description"
             ]
@@ -99,21 +99,21 @@
           },
           {
             "group": "Twitch",
-            "openapi": "api-reference/oda-twitch-service-0.1.0.yml",
+            "openapi": "api-reference/oda-twitch-service.yml",
             "pages": [
               "twitch-service-description"
             ]
           },
           {
             "group": "Widgets",
-            "openapi": "api-reference/oda-widget-service-0.14.0.yml",
+            "openapi": "api-reference/oda-widget-service.yml",
             "pages": [
               "untitled-page"
             ]
           },
           {
             "group": "Subscriptions",
-            "openapi": "api-reference/oda-subscriptions-service-1.0.0.yml",
+            "openapi": "api-reference/oda-subscriptions-service.yml",
             "pages": [
               "subscriptions-service-description"
             ]
